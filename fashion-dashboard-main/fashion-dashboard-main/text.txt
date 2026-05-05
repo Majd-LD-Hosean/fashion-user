@@ -1,0 +1,98 @@
+      <Formik
+        initialValues={{ name: '' }}
+        onSubmit={() => {
+          console.log('submit!')
+        }}
+        validationSchema={onValidationHandler}
+      >
+        {({
+          isValid,
+          isSubmitting,
+          values,
+          setValues,
+        }: FormikProps<ContactInfoFormValues>) => (
+          <Form>
+            <TextField
+              required={true}
+              label="اسم المستخدم"
+              name="name"
+              type="text"
+            />
+            <Button theme="primary" type="submit" isLoading={isSubmitting}>
+              حفظ التغيرات
+            </Button>
+            {/* <TextField
+              required={true}
+              label="اسم المستخدم"
+              name="name"
+              type="text"
+            />
+            <TextField
+              required={true}
+              label="معرف المستخدم"
+              name="userName"
+              type="text"
+            />
+            <TextField
+              required={true}
+              label="كلمة السر"
+              name="password"
+              type="password"
+              isPassword={true}
+            />
+            
+            <FieldArray name="contactsInfo">
+              {({ push, remove }: FieldArrayRenderProps) => {
+                return (
+                  <>
+                    {values.contactsInfo.map((contactInfo, index) => {
+                      const itemPrefix = `contactsInfo[${index}]`
+                      return (
+                        <div
+                          className="flex w-full items-start justify-center gap-3"
+                          key={index}
+                        >
+                          <HiMiniBars3
+                            className="reorder-handle cursor-grab self-center"
+                            size={'3.5rem'}
+                            // onPointerDown={(event) =>
+                            //   controls.start(event)
+                            // }
+                          />
+                          <SelectField
+                            name={`${itemPrefix}.contactInfoType`}
+                            label="عنوان التفاصيل"
+                            options={optionsContactTypes}
+                            required={true}
+                          />
+                          <TextField
+                            label="التفاصيل"
+                            name={`${itemPrefix}.value`}
+                            type="text"
+                            required={true}
+                          />
+                          <IoCloseOutline
+                            onClick={() => remove(index)}
+                            size={'3.5rem'}
+                            className="h-auto self-center rounded-md bg-none text-danger-500 transition-all hover:bg-danger-500/30 hover:text-danger-600"
+                          />
+                        </div>
+                      )
+                    })}
+                    <div className="flex w-full justify-end">
+                      <Button
+                        type="button"
+                        styleType="outline"
+                        onClick={() => push(emptyFriend)}
+                      >
+                        إضافة
+                      </Button>
+                    </div>
+                  </>
+                )
+              }}
+            </FieldArray> */}
+            <div className="mt-4 flex justify-end"></div>
+          </Form>
+        )}
+      </Formik>

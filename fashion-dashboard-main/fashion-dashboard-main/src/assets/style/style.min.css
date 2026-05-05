@@ -1,0 +1,235 @@
+:root {
+  --heading-color: color-mix(in srgb, #4b465c, white 10%);
+  --body-color: color-mix(in srgb, #4b465c, white 20%);
+  --muted-color: color-mix(in srgb, #4b465c, white 50%);
+  --placeholder-color: color-mix(in srgb, #4b465c, white 60%);
+  --background-color: #f8f7fa;
+  --border-color: #dbdade;
+  --primary-color-100: color-mix(in srgb, #1d1d1b, white 80%);
+  --primary-color-200: color-mix(in srgb, #1d1d1b, white 60%);
+  --primary-color-300: color-mix(in srgb, #1d1d1b, white 40%);
+  --primary-color-400: color-mix(in srgb, #1d1d1b, white 20%);
+  --primary-color-500: 29 29 27;
+  --primary-color-600: color-mix(in srgb, #1d1d1b, black 10%);
+  --primary-color-700: color-mix(in srgb, #1d1d1b, black 15%);
+  --primary-color-800: color-mix(in srgb, #1d1d1b, black 20%);
+  --primary-color-900: color-mix(in srgb, #1d1d1b, black 25%);
+  --secondary-color-100: color-mix(in srgb, #732626, white 80%);
+  --secondary-color-200: color-mix(in srgb, #732626, white 60%);
+  --secondary-color-300: color-mix(in srgb, #732626, white 40%);
+  --secondary-color-400: color-mix(in srgb, #732626, white 20%);
+  --secondary-color-500: 115 38 38;
+  --secondary-color-600: color-mix(in srgb, #732626, black 10%);
+  --secondary-color-700: color-mix(in srgb, #732626, black 15%);
+  --secondary-color-800: color-mix(in srgb, #732626, black 20%);
+  --secondary-color-900: color-mix(in srgb, #732626, black 25%);
+  --gray-color-100: color-mix(in srgb, #4b465c, white 95%);
+  --gray-color-200: color-mix(in srgb, #4b465c, white 80%);
+  --gray-color-300: color-mix(in srgb, #4b465c, white 70%);
+  --gray-color-400: color-mix(in srgb, #4b465c, white 60%);
+  --gray-color-500: 75 70 92;
+  --gray-color-600: color-mix(in srgb, #4b465c, black 40%);
+  --gray-color-700: color-mix(in srgb, #4b465c, black 30%);
+  --gray-color-800: color-mix(in srgb, #4b465c, black 20%);
+  --gray-color-900: color-mix(in srgb, #4b465c, black 10%);
+  --warning-color-100: color-mix(in srgb, #ff9f43, white 80%);
+  --warning-color-200: color-mix(in srgb, #ff9f43, white 60%);
+  --warning-color-300: color-mix(in srgb, #ff9f43, white 40%);
+  --warning-color-400: color-mix(in srgb, #ff9f43, white 20%);
+  --warning-color-500: 255 159 67;
+  --warning-color-600: color-mix(in srgb, #ff9f43, black 10%);
+  --warning-color-700: color-mix(in srgb, #ff9f43, black 15%);
+  --warning-color-800: color-mix(in srgb, #ff9f43, black 20%);
+  --warning-color-900: color-mix(in srgb, #ff9f43, black 25%);
+  --info-color-100: color-mix(in srgb, #00cfe8, white 80%);
+  --info-color-200: color-mix(in srgb, #00cfe8, white 60%);
+  --info-color-300: color-mix(in srgb, #00cfe8, white 40%);
+  --info-color-400: color-mix(in srgb, #00cfe8, white 20%);
+  --info-color-500: 0 207 232;
+  --info-color-600: color-mix(in srgb, #00cfe8, black 10%);
+  --info-color-700: color-mix(in srgb, #00cfe8, black 15%);
+  --info-color-800: color-mix(in srgb, #00cfe8, black 20%);
+  --info-color-900: color-mix(in srgb, #00cfe8, black 25%);
+  --success-color-100: color-mix(in srgb, #28c76f, white 80%);
+  --success-color-200: color-mix(in srgb, #28c76f, white 60%);
+  --success-color-300: color-mix(in srgb, #28c76f, white 40%);
+  --success-color-400: color-mix(in srgb, #28c76f, white 20%);
+  --success-color-500: 40 199 111;
+  --success-color-600: color-mix(in srgb, #28c76f, black 10%);
+  --success-color-700: color-mix(in srgb, #28c76f, black 15%);
+  --success-color-800: color-mix(in srgb, #28c76f, black 20%);
+  --success-color-900: color-mix(in srgb, #28c76f, black 25%);
+  --danger-color-100: color-mix(in srgb, #ea5455, white 80%);
+  --danger-color-200: color-mix(in srgb, #ea5455, white 60%);
+  --danger-color-300: color-mix(in srgb, #ea5455, white 40%);
+  --danger-color-400: color-mix(in srgb, #ea5455, white 20%);
+  --danger-color-500: 234 84 85;
+  --danger-color-600: color-mix(in srgb, #ea5455, black 10%);
+  --danger-color-700: color-mix(in srgb, #ea5455, black 15%);
+  --danger-color-800: color-mix(in srgb, #ea5455, black 20%);
+  --danger-color-900: color-mix(in srgb, #ea5455, black 25%);
+  --dark-color-100: color-mix(in srgb, #4b4b4b, white 80%);
+  --dark-color-200: color-mix(in srgb, #4b4b4b, white 60%);
+  --dark-color-300: color-mix(in srgb, #4b4b4b, white 40%);
+  --dark-color-400: color-mix(in srgb, #4b4b4b, white 20%);
+  --dark-color-500: 75 75 75;
+  --dark-color-600: color-mix(in srgb, #4b4b4b, black 10%);
+  --dark-color-700: color-mix(in srgb, #4b4b4b, black 15%);
+  --dark-color-800: color-mix(in srgb, #4b4b4b, black 20%);
+  --dark-color-900: color-mix(in srgb, #4b4b4b, black 25%);
+  --semi-dark-color: 36 39 69;
+  --rs-primary-50: var(--primary-color-100);
+  --rs-primary-100: var(--primary-color-100);
+  --rs-primary-200: var(--primary-color-200);
+  --rs-primary-300: var(--primary-color-300);
+  --rs-primary-400: var(--primary-color-400);
+  --rs-primary-500: rgb(var(--primary-color-500));
+  --rs-primary-600: var(--primary-color-600);
+  --rs-primary-700: var(--primary-color-700);
+  --rs-primary-800: var(--primary-color-800);
+  --rs-primary-900: var(--primary-color-900);
+}
+
+.rdt_Table {
+  overflow-x: auto;
+}
+.rdt_Table .rdt_TableHead .rdt_TableHeadRow {
+  background: inherit;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 14.51px;
+  color: var(--heading-color);
+}
+.rdt_Table .rdt_TableBody {
+  background: inherit;
+}
+.rdt_Table .rdt_TableBody .rdt_TableRow {
+  color: var(--body-color);
+  background: inherit;
+}
+
+.rs-picker {
+  border: 1px solid var(--rs-border-primary);
+  outline: none !important;
+  box-shadow: none !important;
+}
+.rs-picker.rs-picker-focused {
+  border: 1px solid rgb(var(--primary-color-500));
+}
+.rs-picker:not(.rs-picker-disabled):hover {
+  border: 1px solid var(--rs-border-primary);
+}
+
+.rs-picker-default .rs-picker-toggle.rs-btn {
+  outline: none;
+  box-shadow: none;
+  cursor: pointer;
+}
+.rs-picker-default .rs-picker-toggle.rs-btn .rs-picker-toggle-value {
+  color: rgb(var(--primary-color-500)) !important;
+}
+
+.rs-picker-select-menu-item:hover {
+  background-color: rgb(var(--primary-color-500)/0.1);
+  color: rgb(var(--primary-color-500));
+  transition: all ease-in 0.2s;
+}
+
+.rs-input-group {
+  border: none;
+  width: 100%;
+}
+.rs-input-group:focus-within,
+.rs-input-group .rs-input-group:not(.rs-input-group-disabled).rs-input-group-focus {
+  outline: none !important;
+}
+
+.rs-toggle-checked .rs-toggle-presentation, .rs-toggle-checked .rs-toggle-presentation:hover {
+  background: rgb(var(--primary-color-500));
+}
+
+.rs-radio-wrapper {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.rs-radio-checker {
+  width: 100%;
+}
+
+.rs-radio label {
+  display: flex;
+  gap: 1rem;
+  align-items: end;
+}
+
+.rs-modal-wrapper {
+  backdrop-filter: blur(4px);
+  background: rgba(122, 125, 144, 0.161);
+}
+.rs-modal-wrapper .rs-modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) !important;
+  margin: 0;
+  border-radius: 6px;
+}
+.rs-modal-wrapper .rs-modal .rs-modal-dialog .rs-modal-content {
+  padding: 36px 65px;
+  box-shadow: 0px 5px 20px 0px rgba(75, 70, 92, 0.4);
+}
+
+.rs-modal-sm {
+  max-width: 90%;
+}
+
+.rs-modal-header .rs-modal-title {
+  line-height: 2;
+}
+.rs-modal-header .rs-modal-header-close {
+  position: absolute;
+  width: 33px;
+  height: 33px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;
+  padding: 6px;
+  box-shadow: 0px 2px 4px 0px rgba(165, 163, 174, 0.3019607843);
+  background-color: white;
+  top: 0;
+  right: 0;
+  transform: translate(20%, -40%);
+}
+.rs-modal-header .rs-modal-header-close:hover {
+  box-shadow: 0px 4px 10px 1px rgba(165, 163, 174, 0.3019607843);
+}
+
+.rs-btn:hover {
+  color: rgb(var(--primary-color-500));
+}
+
+.rs-dropdown-menu {
+  width: 100%;
+  padding: 0;
+}
+.rs-dropdown-menu .rs-dropdown-item {
+  padding: 0;
+}
+
+.rs-dropdown-toggle,
+.rs-dropdown-toggle.rs-btn {
+  padding-top: 12px !important;
+  padding-bottom: 12px;
+  display: flex;
+  align-items: center;
+}
+.rs-dropdown-toggle .rs-dropdown-toggle-caret,
+.rs-dropdown-toggle.rs-btn .rs-dropdown-toggle-caret {
+  top: 12px;
+}
+
+.rs-calendar {
+  direction: ltr;
+}/*# sourceMappingURL=style.min.css.map */
